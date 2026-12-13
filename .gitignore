@@ -1,0 +1,25 @@
+# Python & OS
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.vscode/
+.env
+.DS_Store
+
+# Large datasets, intermediate embeddings, reconstructed images & checkpoints
+face-inversion/data/
+face-inversion/training_files/
+face-inversion/fid/
+face-inversion/soc_output/
+face-inversion/img_id_map.csv
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+
+# PDFs & Slurm logs
+*.pdf
+slurm-*.out

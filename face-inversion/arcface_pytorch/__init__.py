@@ -1,0 +1,1 @@
+from .iresnet import IResNet, IBasicBlock, iresnet34, model_paths
