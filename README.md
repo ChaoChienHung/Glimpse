@@ -51,7 +51,7 @@ For full GPU training, reconstruction, ASR, and FID evaluation on CelebA, see [f
 Glimpse/
 ├── face-inversion/          # Face embedding inversion code, scripts, results & unit tests
 ├── text-inversion/          # Reserved for Text / RAG embedding inversion experiments
-├── docs/                    # Architecture spec & wiki index
+├── docs/                    # Docs index (README.md), specs/, rules/, workflows/
 ├── AGENTS.md                # Agent conventions & strict artifact exclusion rules
 ├── HANDOFF.md               # Latest snapshot & next steps
 ├── INSIGHT.md               # Empirical facts, limitations & hypotheses
@@ -60,8 +60,12 @@ Glimpse/
 └── README.md                # Project entry point
 ```
 
+### Documentation ownership
+
+This is the only full map of which file owns what; other files link here in one line. How `docs/` is classified and which document to read for a task live in [docs/README.md](docs/README.md).
+
 - [AGENTS.md](AGENTS.md) — Commands, boundaries, and Git exclusion rules
 - [HANDOFF.md](HANDOFF.md) — Migration status and next steps
 - [INSIGHT.md](INSIGHT.md) — Cross-modality privacy insights and hypotheses
 - [face-inversion/Experiment-log.md](face-inversion/Experiment-log.md) — Chronological record of SoC runs & metrics
-- [docs/index.md](docs/index.md) & [docs/architecture.md](docs/architecture.md) — Architecture & navigation
+- [docs/README.md](docs/README.md) — Docs classification and task/modality routing; [docs/specs/architecture-spec.md](docs/specs/architecture-spec.md) for modality layout and metrics

@@ -1,6 +1,12 @@
 # AGENTS
 
-Root instructions and **repo-wide non-regression invariants** for **Glimpse** (Embedding Privacy & Representation Inversion research). Keep this file concise (`< 150 lines`); see [docs/index.md](docs/index.md) for navigation.
+Root instructions and **repo-wide non-regression invariants** for **Glimpse** (Embedding Privacy & Representation Inversion research). Keep this file concise (`< 150 lines`); see [docs/README.md](docs/README.md) for navigation.
+
+## Related
+
+- `README.md`: terminology, repository map, everyday workflow, and the full documentation-ownership map.
+- `docs/`: contracts, procedures, guides, and implementation notes; enter through `docs/README.md`.
+- `skills/`: portable task procedures (none yet); check triggers as described in Documentation & Skills below.
 
 ## Commands
 
@@ -17,7 +23,7 @@ Full GPU training/evaluation commands for `face-inversion/` are documented in [f
 
 ### Always
 
-- Read `HANDOFF.md` and `git status --short` before acting; distinguish CPU unit checks from full CelebA GPU runs.
+- **Enter through the indexes first (unconditional)**: before any non-trivial task, do both steps in Documentation & Skills (`docs/README.md` routes, `skills/` triggers) and read `README.md` (Terminology, Repository Map, Documentation ownership). When resuming work, read `HANDOFF.md` and check `git status --short`. Distinguish CPU unit checks from full CelebA GPU runs.
 - Keep `face-inversion/tests/` runnable on CPU with only `numpy` + Python stdlib (no CelebA images or ArcFace `.pth` weights required).
 - Keep all datasets, model weights, reconstructed images, and PDFs out of Git.
 
@@ -30,13 +36,14 @@ Full GPU training/evaluation commands for `face-inversion/` are documented in [f
 - Commit `face-inversion/data/`, `face-inversion/training_files/`, `face-inversion/fid/`, `face-inversion/soc_output/`, `face-inversion/img_id_map.csv`, `*.pth`/`*.pt`, or `*.pdf` files.
 - Mutate historical `results/*/test/{distances.npy,plot.png}` or rewrite logged metrics in `face-inversion/Experiment-log.md`.
 
-## Subsystem Map
+## Documentation & Skills
 
-| Subsystem | Scope | Entry / Docs |
-| --- | --- | --- |
-| Face Inversion (`face-inversion/`) | ArcFace + CelebA template protection & inversion | [face-inversion/README.md](face-inversion/README.md), [face-inversion/Experiment-log.md](face-inversion/Experiment-log.md) |
-| Text Inversion (`text-inversion/`) | Reserved for Text / RAG embedding inversion | [text-inversion/README.md](text-inversion/README.md) |
-| Docs (`docs/`) | Architecture spec & documentation index | [docs/index.md](docs/index.md), [docs/architecture.md](docs/architecture.md) |
+This file holds no task-to-document routes: they live in one place so they can grow without growing this file. No agent loads these folders automatically, so before any non-trivial task:
+
+1. **`docs/`**: read `docs/README.md` and open every document it routes the task to. To add a route, edit `docs/README.md`, not this file.
+2. **`skills/`**: this repo has none yet. Once added, list triggers with `grep -H '^description:' skills/*/SKILL.md`; when a description's `Use when ...` matches, read that `SKILL.md` in full and follow it.
+
+Repo-specific procedures go in `docs/workflows/`; portable, self-contained ones go in `skills/` (placement rules in `docs/README.md`). Modality notes live next to their code (`face-inversion/README.md`, `text-inversion/README.md`); run facts in `face-inversion/Experiment-log.md`.
 
 ## Repo-Wide Non-Regression Invariants
 
