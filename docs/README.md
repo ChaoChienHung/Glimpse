@@ -41,6 +41,7 @@ Glimpse is an **Embedding Privacy** research repository studying how much raw da
 | `tech/` | What technology is used and how it is implemented now | Describes current state | (none yet) |
 | `agents/` | Portable agent guardrails, evals, workflows, provenance | Per file | (none yet) |
 | `miscellaneous/` | Reference material that fits nowhere else yet | Not binding | (none yet) |
+| `local/` | Private or machine-only notes and drafts | Not binding; ignored by Git, and committed docs never link here | — |
 
 Placement:
 

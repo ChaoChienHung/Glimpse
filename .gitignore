@@ -23,3 +23,6 @@ face-inversion/img_id_map.csv
 # PDFs & Slurm logs
 *.pdf
 slurm-*.out
+
+# Private or machine-only notes
+/docs/local/
